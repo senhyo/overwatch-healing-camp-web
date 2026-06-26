@@ -2,7 +2,6 @@ name = "overwatch-healing-camp-web"
 pages_build_output_dir = "."
 compatibility_date = "2026-01-01"
 
-# KV id는 `wrangler kv namespace create OWHC_KV` 후 채움 (Task 6)
 [[kv_namespaces]]
 binding = "OWHC_KV"
-id = "TODO_FILL_AFTER_CREATE"
+id = "d7b7d00aac2c40a9985bdd2336cdc78e"

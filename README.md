@@ -6,7 +6,7 @@
 wrangler pages dev .   # .dev.vars 의 시크릿 사용
 
 ## 테스트
-node --test test/
+node --test          # 자동 탐색 (test/*.mjs)
 
 ## 배포
 main 브랜치 push 시 Cloudflare Pages 자동 배포.
